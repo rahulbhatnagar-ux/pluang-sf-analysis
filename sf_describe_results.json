@@ -1,0 +1,2922 @@
+{
+  "Case": {
+    "fields": [
+      {
+        "name": "CaseNumber",
+        "type": "string"
+      },
+      {
+        "name": "ContactId",
+        "type": "reference",
+        "referenceTo": [
+          "Contact"
+        ],
+        "relationshipName": "Contact"
+      },
+      {
+        "name": "AccountId",
+        "type": "reference",
+        "referenceTo": [
+          "Account"
+        ],
+        "relationshipName": "Account"
+      },
+      {
+        "name": "EntitlementId",
+        "type": "reference",
+        "referenceTo": [
+          "Entitlement"
+        ],
+        "relationshipName": "Entitlement"
+      },
+      {
+        "name": "SourceId",
+        "type": "reference",
+        "referenceTo": [
+          "EmailMessage",
+          "LiveChatTranscript",
+          "MessagingSession",
+          "SocialPost"
+        ],
+        "relationshipName": "Source"
+      },
+      {
+        "name": "ParentId",
+        "type": "reference",
+        "referenceTo": [
+          "Case"
+        ],
+        "relationshipName": "Parent"
+      },
+      {
+        "name": "SuppliedName",
+        "type": "string"
+      },
+      {
+        "name": "SuppliedEmail",
+        "type": "email"
+      },
+      {
+        "name": "SuppliedPhone",
+        "type": "string"
+      },
+      {
+        "name": "SuppliedCompany",
+        "type": "string"
+      },
+      {
+        "name": "Type",
+        "type": "picklist"
+      },
+      {
+        "name": "Status",
+        "type": "picklist"
+      },
+      {
+        "name": "Reason",
+        "type": "picklist"
+      },
+      {
+        "name": "Origin",
+        "type": "picklist"
+      },
+      {
+        "name": "Language",
+        "type": "picklist"
+      },
+      {
+        "name": "Subject",
+        "type": "string"
+      },
+      {
+        "name": "Priority",
+        "type": "picklist"
+      },
+      {
+        "name": "Description",
+        "type": "textarea"
+      },
+      {
+        "name": "IsClosed",
+        "type": "boolean"
+      },
+      {
+        "name": "ClosedDate",
+        "type": "datetime"
+      },
+      {
+        "name": "IsEscalated",
+        "type": "boolean"
+      },
+      {
+        "name": "OwnerId",
+        "type": "reference",
+        "referenceTo": [
+          "Group",
+          "User"
+        ],
+        "relationshipName": "Owner"
+      },
+      {
+        "name": "ContactPhone",
+        "type": "phone"
+      },
+      {
+        "name": "ContactMobile",
+        "type": "phone"
+      },
+      {
+        "name": "ContactEmail",
+        "type": "email"
+      },
+      {
+        "name": "ContactFax",
+        "type": "phone"
+      },
+      {
+        "name": "Comments",
+        "type": "textarea"
+      },
+      {
+        "name": "Approver__c",
+        "type": "reference",
+        "referenceTo": [
+          "User"
+        ],
+        "relationshipName": "Approver__r"
+      },
+      {
+        "name": "Average_Response_Time__c",
+        "type": "string"
+      },
+      {
+        "name": "On_SLA_L2__c",
+        "type": "string"
+      },
+      {
+        "name": "ON_SLA_L1__c",
+        "type": "string"
+      },
+      {
+        "name": "Agent_Action__c",
+        "type": "string"
+      },
+      {
+        "name": "Agent_Aging_in_Minutes__c",
+        "type": "double"
+      },
+      {
+        "name": "First_Agent_Reply_Time__c",
+        "type": "datetime"
+      },
+      {
+        "name": "First_Customer_Reply_Time__c",
+        "type": "datetime"
+      },
+      {
+        "name": "Last_Ticket_State__c",
+        "type": "string"
+      },
+      {
+        "name": "Image__c",
+        "type": "textarea"
+      },
+      {
+        "name": "JIRA_ID__c",
+        "type": "string"
+      },
+      {
+        "name": "JIRA_Issue_Assignee__c",
+        "type": "string"
+      },
+      {
+        "name": "JIRA_Issue_Description__c",
+        "type": "textarea"
+      },
+      {
+        "name": "JIRA_Key__c",
+        "type": "string"
+      },
+      {
+        "name": "JIRA_Status__c",
+        "type": "string"
+      },
+      {
+        "name": "JIRA_URL__c",
+        "type": "url"
+      },
+      {
+        "name": "JIRA_issue_Name__c",
+        "type": "string"
+      },
+      {
+        "name": "JiraParent__c",
+        "type": "string"
+      },
+      {
+        "name": "Jira_Description_Rich_Text__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Last_Agent_Reply_Time__c",
+        "type": "datetime"
+      },
+      {
+        "name": "Last_Customer_Reply_Time__c",
+        "type": "datetime"
+      },
+      {
+        "name": "More_than_one_case__c",
+        "type": "boolean"
+      },
+      {
+        "name": "PS_androidOsVersion__c",
+        "type": "double"
+      },
+      {
+        "name": "PS_appVersionCode__c",
+        "type": "double"
+      },
+      {
+        "name": "PS_appVersionName__c",
+        "type": "textarea"
+      },
+      {
+        "name": "PS_authorName__c",
+        "type": "textarea"
+      },
+      {
+        "name": "PS_cpuMake__c",
+        "type": "textarea"
+      },
+      {
+        "name": "PS_cpuModel__c",
+        "type": "textarea"
+      },
+      {
+        "name": "PS_deviceClass__c",
+        "type": "textarea"
+      },
+      {
+        "name": "PS_device__c",
+        "type": "textarea"
+      },
+      {
+        "name": "PS_glEsVersion__c",
+        "type": "double"
+      },
+      {
+        "name": "PS_manufacturer__c",
+        "type": "textarea"
+      },
+      {
+        "name": "PS_nanos__c",
+        "type": "double"
+      },
+      {
+        "name": "PS_nativePlatform__c",
+        "type": "textarea"
+      },
+      {
+        "name": "PS_originalText__c",
+        "type": "textarea"
+      },
+      {
+        "name": "PS_productName__c",
+        "type": "textarea"
+      },
+      {
+        "name": "PS_ramMb__c",
+        "type": "double"
+      },
+      {
+        "name": "PS_reviewId__c",
+        "type": "textarea"
+      },
+      {
+        "name": "PS_reviewerLanguage__c",
+        "type": "textarea"
+      },
+      {
+        "name": "PS_screenDensityDpi__c",
+        "type": "double"
+      },
+      {
+        "name": "PS_screenHeightPx__c",
+        "type": "double"
+      },
+      {
+        "name": "PS_screenWidthPx__c",
+        "type": "double"
+      },
+      {
+        "name": "PS_seconds__c",
+        "type": "double"
+      },
+      {
+        "name": "PS_starRating__c",
+        "type": "double"
+      },
+      {
+        "name": "PS_text__c",
+        "type": "textarea"
+      },
+      {
+        "name": "PS_thumbsDownCount__c",
+        "type": "double"
+      },
+      {
+        "name": "PS_thumbsUpCount__c",
+        "type": "double"
+      },
+      {
+        "name": "Priority_Ticket__c",
+        "type": "boolean"
+      },
+      {
+        "name": "Remark_Ticket__c",
+        "type": "string"
+      },
+      {
+        "name": "Qualitative_QA_Assesment__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Remark__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Reopen_Count__c",
+        "type": "double"
+      },
+      {
+        "name": "Send_Suvey__c",
+        "type": "boolean"
+      },
+      {
+        "name": "Ticket_Aging__c",
+        "type": "double"
+      },
+      {
+        "name": "Ticket_Aging_in_Days__c",
+        "type": "string"
+      },
+      {
+        "name": "Ticket_Category__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Ticket_Position__c",
+        "type": "string"
+      },
+      {
+        "name": "Ticket_Reopen__c",
+        "type": "boolean"
+      },
+      {
+        "name": "Ticket_Title__c",
+        "type": "string"
+      },
+      {
+        "name": "User_ID__c",
+        "type": "string"
+      },
+      {
+        "name": "Within_SLA__c",
+        "type": "boolean"
+      },
+      {
+        "name": "pluang_identifier__c",
+        "type": "string"
+      },
+      {
+        "name": "Handling_Time_Agent__c",
+        "type": "string"
+      },
+      {
+        "name": "Time_Stamp__c",
+        "type": "double"
+      },
+      {
+        "name": "First_Agent_Response_Time__c",
+        "type": "string"
+      },
+      {
+        "name": "First_Customer_Response_Time__c",
+        "type": "string"
+      },
+      {
+        "name": "Items__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Last_Ticket_State_MF__c",
+        "type": "string"
+      },
+      {
+        "name": "Is_Parent__c",
+        "type": "boolean"
+      },
+      {
+        "name": "Sub_Category__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Time_Resolution__c",
+        "type": "string"
+      },
+      {
+        "name": "Agent_Aging__c",
+        "type": "double"
+      },
+      {
+        "name": "Agent_Offline__c",
+        "type": "datetime"
+      },
+      {
+        "name": "Owner_IsOffline__c",
+        "type": "boolean"
+      },
+      {
+        "name": "Auto_Closed__c",
+        "type": "boolean"
+      },
+      {
+        "name": "Bot_Transcript__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Call_Recording_URL__c",
+        "type": "textarea"
+      },
+      {
+        "name": "SLA_Closing_Time__c",
+        "type": "string"
+      },
+      {
+        "name": "Date_Today__c",
+        "type": "datetime"
+      },
+      {
+        "name": "Response_Time_24H_L2__c",
+        "type": "string"
+      },
+      {
+        "name": "Served_Time__c",
+        "type": "string"
+      },
+      {
+        "name": "Flagging_Case__c",
+        "type": "string"
+      },
+      {
+        "name": "Date_Send_Survey_by_WA__c",
+        "type": "date"
+      },
+      {
+        "name": "PS_Agent_Responds__c",
+        "type": "textarea"
+      },
+      {
+        "name": "PS_Texts__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Contact_Phone_Number__c",
+        "type": "string"
+      },
+      {
+        "name": "Contact_Email__c",
+        "type": "string"
+      },
+      {
+        "name": "Contact_User_Name__c",
+        "type": "string"
+      },
+      {
+        "name": "Follow_Up_Date__c",
+        "type": "date"
+      },
+      {
+        "name": "Last_Agent_Reply_By__c",
+        "type": "reference",
+        "referenceTo": [
+          "User"
+        ],
+        "relationshipName": "Last_Agent_Reply_By__r"
+      },
+      {
+        "name": "Last_time_Reply__c",
+        "type": "double"
+      },
+      {
+        "name": "Txn_ID_Record__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Outbound_Team__c",
+        "type": "string"
+      },
+      {
+        "name": "Action_WhatsApp__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Note_Call_Result__c",
+        "type": "textarea"
+      },
+      {
+        "name": "DoubleData__c",
+        "type": "string"
+      },
+      {
+        "name": "Agent_OB_On_Duty__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Total_Attempt_Calls__c",
+        "type": "double"
+      },
+      {
+        "name": "Jira_Project__c",
+        "type": "string"
+      },
+      {
+        "name": "Jira_Created_By__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Aging_Ticket__c",
+        "type": "double"
+      },
+      {
+        "name": "User_Tags__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Addtional_Phone_Number__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Agent_Handle_On_Duty__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Call_Result__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Handle_By__c",
+        "type": "string"
+      },
+      {
+        "name": "X1st_agent_response_time__c",
+        "type": "double"
+      },
+      {
+        "name": "Survey_Rating_WA__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Range_Ticket__c",
+        "type": "string"
+      },
+      {
+        "name": "Call_Date__c",
+        "type": "date"
+      },
+      {
+        "name": "Ticket_Range__c",
+        "type": "string"
+      },
+      {
+        "name": "Task_Outbound_Team__c",
+        "type": "string"
+      },
+      {
+        "name": "CE_Notes__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Closing_Time__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Reason_Out_SLA_1st_Response__c",
+        "type": "picklist"
+      },
+      {
+        "name": "SLA_1st_Response_Time__c",
+        "type": "string"
+      },
+      {
+        "name": "Date_Time_Closed__c",
+        "type": "datetime"
+      },
+      {
+        "name": "Mutual_Fund_Reminder_Send__c",
+        "type": "datetime"
+      },
+      {
+        "name": "Count_of_Reply_L1__c",
+        "type": "double"
+      },
+      {
+        "name": "Count_of_Reply_CSR__c",
+        "type": "double"
+      },
+      {
+        "name": "Count_of_Reply_L1_Chat__c",
+        "type": "double"
+      },
+      {
+        "name": "Issue_Category__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Issue_Description__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Pluang_Plus__c",
+        "type": "boolean"
+      },
+      {
+        "name": "Agent_Offline_Hour_End__c",
+        "type": "datetime"
+      },
+      {
+        "name": "Agent_Offline_Hour_Start__c",
+        "type": "datetime"
+      },
+      {
+        "name": "Hours_Since_Last_Agent_Reply__c",
+        "type": "double"
+      },
+      {
+        "name": "Minutes_since_last_Agent__c",
+        "type": "double"
+      },
+      {
+        "name": "Offline_Paused_Time__c",
+        "type": "double"
+      },
+      {
+        "name": "SLA_Breached__c",
+        "type": "boolean"
+      },
+      {
+        "name": "SLA_First_Response__c",
+        "type": "picklist"
+      },
+      {
+        "name": "SLA_Hours__c",
+        "type": "picklist"
+      },
+      {
+        "name": "SLA_Pause_Start__c",
+        "type": "datetime"
+      },
+      {
+        "name": "SLA_Pause_Time__c",
+        "type": "double"
+      },
+      {
+        "name": "Escalate_Case__c",
+        "type": "boolean"
+      },
+      {
+        "name": "SLA_Indicator__c",
+        "type": "string"
+      },
+      {
+        "name": "SLA_Remaining_Time__c",
+        "type": "double"
+      },
+      {
+        "name": "Priority_Case__c",
+        "type": "boolean"
+      },
+      {
+        "name": "Resolved_Time__c",
+        "type": "datetime"
+      },
+      {
+        "name": "First_Agent_Response_in_Minutes__c",
+        "type": "double"
+      },
+      {
+        "name": "NBC_Week_Range__c",
+        "type": "string"
+      },
+      {
+        "name": "Sent_Email_From_Flow__c",
+        "type": "boolean"
+      },
+      {
+        "name": "Origin_Auto__c",
+        "type": "string"
+      }
+    ],
+    "relationships": [
+      "ContactId -> Contact (via Contact)",
+      "AccountId -> Account (via Account)",
+      "EntitlementId -> Entitlement (via Entitlement)",
+      "SourceId -> EmailMessage,LiveChatTranscript,MessagingSession,SocialPost (via Source)",
+      "ParentId -> Case (via Parent)",
+      "OwnerId -> Group,User (via Owner)",
+      "Approver__c -> User (via Approver__r)",
+      "Last_Agent_Reply_By__c -> User (via Last_Agent_Reply_By__r)"
+    ],
+    "label": "Case",
+    "queryable": true
+  },
+  "MessagingSession": {
+    "fields": [
+      {
+        "name": "OwnerId",
+        "type": "reference",
+        "referenceTo": [
+          "Group",
+          "User"
+        ],
+        "relationshipName": "Owner"
+      },
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "MessagingChannelId",
+        "type": "reference",
+        "referenceTo": [
+          "MessagingChannel"
+        ],
+        "relationshipName": "MessagingChannel"
+      },
+      {
+        "name": "MessagingEndUserId",
+        "type": "reference",
+        "referenceTo": [
+          "MessagingEndUser"
+        ],
+        "relationshipName": "MessagingEndUser"
+      },
+      {
+        "name": "Status",
+        "type": "picklist"
+      },
+      {
+        "name": "CaseId",
+        "type": "reference",
+        "referenceTo": [
+          "Case"
+        ],
+        "relationshipName": "Case"
+      },
+      {
+        "name": "LeadId",
+        "type": "reference",
+        "referenceTo": [
+          "Lead"
+        ],
+        "relationshipName": "Lead"
+      },
+      {
+        "name": "OpportunityId",
+        "type": "reference",
+        "referenceTo": [
+          "Opportunity"
+        ],
+        "relationshipName": "Opportunity"
+      },
+      {
+        "name": "AcceptTime",
+        "type": "datetime"
+      },
+      {
+        "name": "StartTime",
+        "type": "datetime"
+      },
+      {
+        "name": "EndTime",
+        "type": "datetime"
+      },
+      {
+        "name": "Origin",
+        "type": "picklist"
+      },
+      {
+        "name": "AgentType",
+        "type": "picklist"
+      },
+      {
+        "name": "SessionKey",
+        "type": "string"
+      },
+      {
+        "name": "TargetUserId",
+        "type": "reference",
+        "referenceTo": [
+          "User"
+        ],
+        "relationshipName": "TargetUser"
+      },
+      {
+        "name": "ChannelGroup",
+        "type": "string"
+      },
+      {
+        "name": "ChannelIntent",
+        "type": "string"
+      },
+      {
+        "name": "ChannelLocale",
+        "type": "string"
+      },
+      {
+        "name": "EndUserLanguage",
+        "type": "picklist"
+      },
+      {
+        "name": "ConversationId",
+        "type": "reference",
+        "referenceTo": [
+          "Conversation"
+        ],
+        "relationshipName": "Conversation"
+      },
+      {
+        "name": "EndUserAccountId",
+        "type": "reference",
+        "referenceTo": [
+          "Account"
+        ],
+        "relationshipName": "EndUserAccount"
+      },
+      {
+        "name": "EndUserContactId",
+        "type": "reference",
+        "referenceTo": [
+          "Contact"
+        ],
+        "relationshipName": "EndUserContact"
+      },
+      {
+        "name": "ChannelType",
+        "type": "picklist"
+      },
+      {
+        "name": "ChannelName",
+        "type": "string"
+      },
+      {
+        "name": "ChannelKey",
+        "type": "string"
+      },
+      {
+        "name": "PreviewDetails",
+        "type": "string"
+      },
+      {
+        "name": "EndUserMessageCount",
+        "type": "int"
+      },
+      {
+        "name": "AgentMessageCount",
+        "type": "int"
+      },
+      {
+        "name": "EndedByType",
+        "type": "picklist"
+      },
+      {
+        "name": "ChannelEndUserFormula",
+        "type": "string"
+      },
+      {
+        "name": "Language__c",
+        "type": "string"
+      },
+      {
+        "name": "Live_Chat_Time_in_Minutes__c",
+        "type": "double"
+      },
+      {
+        "name": "Name__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Phone__c",
+        "type": "string"
+      },
+      {
+        "name": "Pluang_Plus__c",
+        "type": "string"
+      },
+      {
+        "name": "SID__c",
+        "type": "string"
+      },
+      {
+        "name": "End_User_Email__c",
+        "type": "email"
+      },
+      {
+        "name": "Case_Origin__c",
+        "type": "string"
+      },
+      {
+        "name": "Case_Priority__c",
+        "type": "boolean"
+      },
+      {
+        "name": "SessionOwnerName_Auto__c",
+        "type": "string"
+      },
+      {
+        "name": "Priority_Case_Auto__c",
+        "type": "boolean"
+      },
+      {
+        "name": "UserTagAuto__c",
+        "type": "string"
+      }
+    ],
+    "relationships": [
+      "OwnerId -> Group,User (via Owner)",
+      "MessagingChannelId -> MessagingChannel (via MessagingChannel)",
+      "MessagingEndUserId -> MessagingEndUser (via MessagingEndUser)",
+      "CaseId -> Case (via Case)",
+      "LeadId -> Lead (via Lead)",
+      "OpportunityId -> Opportunity (via Opportunity)",
+      "TargetUserId -> User (via TargetUser)",
+      "ConversationId -> Conversation (via Conversation)",
+      "EndUserAccountId -> Account (via EndUserAccount)",
+      "EndUserContactId -> Contact (via EndUserContact)"
+    ],
+    "label": "Messaging Session",
+    "queryable": true
+  },
+  "LiveChatTranscript": {
+    "fields": [
+      {
+        "name": "OwnerId",
+        "type": "reference",
+        "referenceTo": [
+          "Group",
+          "User"
+        ],
+        "relationshipName": "Owner"
+      },
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "LiveChatVisitorId",
+        "type": "reference",
+        "referenceTo": [
+          "LiveChatVisitor"
+        ],
+        "relationshipName": "LiveChatVisitor"
+      },
+      {
+        "name": "Body",
+        "type": "textarea"
+      },
+      {
+        "name": "ContactId",
+        "type": "reference",
+        "referenceTo": [
+          "Contact"
+        ],
+        "relationshipName": "Contact"
+      },
+      {
+        "name": "LeadId",
+        "type": "reference",
+        "referenceTo": [
+          "Lead"
+        ],
+        "relationshipName": "Lead"
+      },
+      {
+        "name": "CaseId",
+        "type": "reference",
+        "referenceTo": [
+          "Case"
+        ],
+        "relationshipName": "Case"
+      },
+      {
+        "name": "AccountId",
+        "type": "reference",
+        "referenceTo": [
+          "Account"
+        ],
+        "relationshipName": "Account"
+      },
+      {
+        "name": "LiveChatDeploymentId",
+        "type": "reference",
+        "referenceTo": [
+          "LiveChatDeployment"
+        ],
+        "relationshipName": "LiveChatDeployment"
+      },
+      {
+        "name": "LiveChatButtonId",
+        "type": "reference",
+        "referenceTo": [
+          "LiveChatButton"
+        ],
+        "relationshipName": "LiveChatButton"
+      },
+      {
+        "name": "SkillId",
+        "type": "reference",
+        "referenceTo": [
+          "Skill"
+        ],
+        "relationshipName": "Skill"
+      },
+      {
+        "name": "IpAddress",
+        "type": "string"
+      },
+      {
+        "name": "Location",
+        "type": "string"
+      },
+      {
+        "name": "UserAgent",
+        "type": "string"
+      },
+      {
+        "name": "Browser",
+        "type": "string"
+      },
+      {
+        "name": "Platform",
+        "type": "string"
+      },
+      {
+        "name": "BrowserLanguage",
+        "type": "string"
+      },
+      {
+        "name": "ScreenResolution",
+        "type": "string"
+      },
+      {
+        "name": "ReferrerUri",
+        "type": "string"
+      },
+      {
+        "name": "Status",
+        "type": "picklist"
+      },
+      {
+        "name": "RequestTime",
+        "type": "datetime"
+      },
+      {
+        "name": "StartTime",
+        "type": "datetime"
+      },
+      {
+        "name": "EndTime",
+        "type": "datetime"
+      },
+      {
+        "name": "EndedBy",
+        "type": "picklist"
+      },
+      {
+        "name": "AverageResponseTimeVisitor",
+        "type": "int"
+      },
+      {
+        "name": "AverageResponseTimeOperator",
+        "type": "int"
+      },
+      {
+        "name": "OperatorMessageCount",
+        "type": "int"
+      },
+      {
+        "name": "VisitorMessageCount",
+        "type": "int"
+      },
+      {
+        "name": "MaxResponseTimeOperator",
+        "type": "int"
+      },
+      {
+        "name": "ChatKey",
+        "type": "string"
+      },
+      {
+        "name": "SupervisorTranscriptBody",
+        "type": "textarea"
+      },
+      {
+        "name": "MaxResponseTimeVisitor",
+        "type": "int"
+      },
+      {
+        "name": "VisitorNetwork",
+        "type": "string"
+      },
+      {
+        "name": "ChatDuration",
+        "type": "int"
+      },
+      {
+        "name": "WaitTime",
+        "type": "int"
+      },
+      {
+        "name": "Abandoned",
+        "type": "int"
+      },
+      {
+        "name": "IsChatbotSession",
+        "type": "boolean"
+      },
+      {
+        "name": "Source_Channel__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Bot_Transcript__c",
+        "type": "textarea"
+      }
+    ],
+    "relationships": [
+      "OwnerId -> Group,User (via Owner)",
+      "LiveChatVisitorId -> LiveChatVisitor (via LiveChatVisitor)",
+      "ContactId -> Contact (via Contact)",
+      "LeadId -> Lead (via Lead)",
+      "CaseId -> Case (via Case)",
+      "AccountId -> Account (via Account)",
+      "LiveChatDeploymentId -> LiveChatDeployment (via LiveChatDeployment)",
+      "LiveChatButtonId -> LiveChatButton (via LiveChatButton)",
+      "SkillId -> Skill (via Skill)"
+    ],
+    "label": "Chat Transcript",
+    "queryable": true
+  },
+  "ConversationEntry": {
+    "fields": [
+      {
+        "name": "ConversationEntityId",
+        "type": "reference",
+        "referenceTo": [
+          "Conversation"
+        ],
+        "relationshipName": null
+      },
+      {
+        "name": "ConversationId",
+        "type": "reference",
+        "referenceTo": [
+          "Conversation",
+          "LiveChatTranscript",
+          "MessagingSession",
+          "VoiceCall"
+        ],
+        "relationshipName": "Conversation"
+      },
+      {
+        "name": "Seq",
+        "type": "int"
+      },
+      {
+        "name": "EntryTime",
+        "type": "datetime"
+      },
+      {
+        "name": "EntryTimeMilliSecs",
+        "type": "int"
+      },
+      {
+        "name": "EntryType",
+        "type": "picklist"
+      },
+      {
+        "name": "ActorType",
+        "type": "picklist"
+      },
+      {
+        "name": "ActorId",
+        "type": "reference",
+        "referenceTo": [
+          "BotDefinition",
+          "ConversationParticipant",
+          "LiveChatVisitor",
+          "MessagingEndUser",
+          "User"
+        ],
+        "relationshipName": "Actor"
+      },
+      {
+        "name": "ActorName",
+        "type": "string"
+      },
+      {
+        "name": "Message",
+        "type": "textarea"
+      },
+      {
+        "name": "MessageStatus",
+        "type": "picklist"
+      },
+      {
+        "name": "MessageStatusCode",
+        "type": "string"
+      },
+      {
+        "name": "MessageSendTime",
+        "type": "datetime"
+      },
+      {
+        "name": "MessageDeliverTime",
+        "type": "datetime"
+      },
+      {
+        "name": "MessageReadTime",
+        "type": "datetime"
+      },
+      {
+        "name": "MessageIdentifier",
+        "type": "string"
+      },
+      {
+        "name": "HasAttachments",
+        "type": "boolean"
+      },
+      {
+        "name": "EntryEndTime",
+        "type": "datetime"
+      },
+      {
+        "name": "ClientTimestamp",
+        "type": "datetime"
+      },
+      {
+        "name": "ClientDuration",
+        "type": "int"
+      },
+      {
+        "name": "ServerReceivedTimestamp",
+        "type": "datetime"
+      }
+    ],
+    "relationships": [
+      "ConversationEntityId -> Conversation (via None)",
+      "ConversationId -> Conversation,LiveChatTranscript,MessagingSession,VoiceCall (via Conversation)",
+      "ActorId -> BotDefinition,ConversationParticipant,LiveChatVisitor,MessagingEndUser,User (via Actor)"
+    ],
+    "label": "Conversation Entry",
+    "queryable": true
+  },
+  "Knowledge__kav": {
+    "fields": [
+      {
+        "name": "KnowledgeArticleId",
+        "type": "reference",
+        "referenceTo": [
+          "Knowledge__ka"
+        ],
+        "relationshipName": null
+      },
+      {
+        "name": "OwnerId",
+        "type": "reference",
+        "referenceTo": [
+          "Group",
+          "User"
+        ],
+        "relationshipName": "Owner"
+      },
+      {
+        "name": "ValidationStatus",
+        "type": "picklist"
+      },
+      {
+        "name": "PublishStatus",
+        "type": "picklist"
+      },
+      {
+        "name": "VersionNumber",
+        "type": "int"
+      },
+      {
+        "name": "IsLatestVersion",
+        "type": "boolean"
+      },
+      {
+        "name": "IsVisibleInApp",
+        "type": "boolean"
+      },
+      {
+        "name": "IsVisibleInPkb",
+        "type": "boolean"
+      },
+      {
+        "name": "IsVisibleInCsp",
+        "type": "boolean"
+      },
+      {
+        "name": "IsVisibleInPrm",
+        "type": "boolean"
+      },
+      {
+        "name": "Language",
+        "type": "picklist"
+      },
+      {
+        "name": "Title",
+        "type": "string"
+      },
+      {
+        "name": "UrlName",
+        "type": "string"
+      },
+      {
+        "name": "ArchivedDate",
+        "type": "datetime"
+      },
+      {
+        "name": "ArchivedById",
+        "type": "reference",
+        "referenceTo": [
+          "User"
+        ],
+        "relationshipName": "ArchivedBy"
+      },
+      {
+        "name": "Summary",
+        "type": "textarea"
+      },
+      {
+        "name": "NextReviewDate",
+        "type": "datetime"
+      },
+      {
+        "name": "LargeLanguageModel",
+        "type": "string"
+      },
+      {
+        "name": "KnowledgeGenerationSrc",
+        "type": "picklist"
+      },
+      {
+        "name": "ArticleNumber",
+        "type": "string"
+      },
+      {
+        "name": "FirstPublishedDate",
+        "type": "datetime"
+      },
+      {
+        "name": "LastPublishedDate",
+        "type": "datetime"
+      },
+      {
+        "name": "ArticleArchivedById",
+        "type": "reference",
+        "referenceTo": [
+          "User"
+        ],
+        "relationshipName": "ArticleArchivedBy"
+      },
+      {
+        "name": "ArticleArchivedDate",
+        "type": "datetime"
+      },
+      {
+        "name": "ArticleCaseAttachCount",
+        "type": "int"
+      },
+      {
+        "name": "ArticleCreatedById",
+        "type": "reference",
+        "referenceTo": [
+          "User"
+        ],
+        "relationshipName": "ArticleCreatedBy"
+      },
+      {
+        "name": "ArticleCreatedDate",
+        "type": "datetime"
+      },
+      {
+        "name": "ArticleTotalViewCount",
+        "type": "int"
+      },
+      {
+        "name": "SourceId",
+        "type": "reference",
+        "referenceTo": [
+          "Case"
+        ],
+        "relationshipName": null
+      },
+      {
+        "name": "RecordTypeId",
+        "type": "reference",
+        "referenceTo": [
+          "RecordType"
+        ],
+        "relationshipName": "RecordType"
+      },
+      {
+        "name": "AssignedToId",
+        "type": "reference",
+        "referenceTo": [
+          "Group",
+          "User"
+        ],
+        "relationshipName": "AssignedTo"
+      },
+      {
+        "name": "AssignedById",
+        "type": "reference",
+        "referenceTo": [
+          "User"
+        ],
+        "relationshipName": "AssignedBy"
+      },
+      {
+        "name": "AssignmentDate",
+        "type": "datetime"
+      },
+      {
+        "name": "AssignmentDueDate",
+        "type": "datetime"
+      },
+      {
+        "name": "AssignmentNote",
+        "type": "textarea"
+      },
+      {
+        "name": "MigratedToFromArticleVersion",
+        "type": "string"
+      },
+      {
+        "name": "Question__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Answer__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Procedure_Purpose__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Procedure_Warnings__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Procedure_Steps__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Procedure_Audience__c",
+        "type": "textarea"
+      },
+      {
+        "name": "QA_Agent__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Article_Created_By__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Creator__c",
+        "type": "picklist"
+      },
+      {
+        "name": "URL_For_Testing__c",
+        "type": "string"
+      },
+      {
+        "name": "Article_Language__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Associated_Article__c",
+        "type": "reference",
+        "referenceTo": [
+          "Knowledge__kav"
+        ],
+        "relationshipName": "Associated_Article__r"
+      },
+      {
+        "name": "Description__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Issue__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Scribe_Link__c",
+        "type": "url"
+      }
+    ],
+    "relationships": [
+      "KnowledgeArticleId -> Knowledge__ka (via None)",
+      "OwnerId -> Group,User (via Owner)",
+      "ArchivedById -> User (via ArchivedBy)",
+      "ArticleArchivedById -> User (via ArticleArchivedBy)",
+      "ArticleCreatedById -> User (via ArticleCreatedBy)",
+      "SourceId -> Case (via None)",
+      "RecordTypeId -> RecordType (via RecordType)",
+      "AssignedToId -> Group,User (via AssignedTo)",
+      "AssignedById -> User (via AssignedBy)",
+      "Associated_Article__c -> Knowledge__kav (via Associated_Article__r)"
+    ],
+    "label": "Knowledge",
+    "queryable": true
+  },
+  "SurveyResponse": {
+    "fields": [
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "InvitationId",
+        "type": "reference",
+        "referenceTo": [
+          "SurveyInvitation"
+        ],
+        "relationshipName": "Invitation"
+      },
+      {
+        "name": "InterviewId",
+        "type": "reference",
+        "referenceTo": [
+          "FlowInterview"
+        ],
+        "relationshipName": "Interview"
+      },
+      {
+        "name": "InterviewGuid",
+        "type": "string"
+      },
+      {
+        "name": "SubmitterId",
+        "type": "reference",
+        "referenceTo": [
+          "Contact",
+          "Lead",
+          "User"
+        ],
+        "relationshipName": "Submitter"
+      },
+      {
+        "name": "Status",
+        "type": "picklist"
+      },
+      {
+        "name": "Language",
+        "type": "picklist"
+      },
+      {
+        "name": "CompletionDateTime",
+        "type": "datetime"
+      },
+      {
+        "name": "IpAddress",
+        "type": "string"
+      },
+      {
+        "name": "Latitude",
+        "type": "double"
+      },
+      {
+        "name": "Longitude",
+        "type": "double"
+      },
+      {
+        "name": "Location",
+        "type": "location"
+      },
+      {
+        "name": "SurveyVersionId",
+        "type": "reference",
+        "referenceTo": [
+          "SurveyVersion"
+        ],
+        "relationshipName": "SurveyVersion"
+      },
+      {
+        "name": "SurveyId",
+        "type": "reference",
+        "referenceTo": [
+          "Survey"
+        ],
+        "relationshipName": "Survey"
+      }
+    ],
+    "relationships": [
+      "InvitationId -> SurveyInvitation (via Invitation)",
+      "InterviewId -> FlowInterview (via Interview)",
+      "SubmitterId -> Contact,Lead,User (via Submitter)",
+      "SurveyVersionId -> SurveyVersion (via SurveyVersion)",
+      "SurveyId -> Survey (via Survey)"
+    ],
+    "label": "Survey Response",
+    "queryable": true
+  },
+  "Survey__c": {
+    "fields": [
+      {
+        "name": "OwnerId",
+        "type": "reference",
+        "referenceTo": [
+          "Group",
+          "User"
+        ],
+        "relationshipName": "Owner"
+      },
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "All_Responses_Anonymous__c",
+        "type": "boolean"
+      },
+      {
+        "name": "Completed_Surveys__c",
+        "type": "double"
+      },
+      {
+        "name": "Hide_Survey_Name__c",
+        "type": "boolean"
+      },
+      {
+        "name": "Share_with_Guest_User__c",
+        "type": "boolean"
+      },
+      {
+        "name": "Submit_Response__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Survey_Container_CSS__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Survey_Header__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Thank_You_Link__c",
+        "type": "url"
+      },
+      {
+        "name": "Thank_You_Text__c",
+        "type": "textarea"
+      },
+      {
+        "name": "URL__c",
+        "type": "string"
+      },
+      {
+        "name": "thankYouLink__c",
+        "type": "string"
+      },
+      {
+        "name": "thankYouText__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Questions__c",
+        "type": "double"
+      }
+    ],
+    "relationships": [
+      "OwnerId -> Group,User (via Owner)"
+    ],
+    "label": "Survey",
+    "queryable": true
+  },
+  "User_Feedback__c": {
+    "fields": [
+      {
+        "name": "OwnerId",
+        "type": "reference",
+        "referenceTo": [
+          "Group",
+          "User"
+        ],
+        "relationshipName": "Owner"
+      },
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "Description__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Dislike__c",
+        "type": "double"
+      },
+      {
+        "name": "Feedback_From__c",
+        "type": "string"
+      },
+      {
+        "name": "Like__c",
+        "type": "double"
+      },
+      {
+        "name": "Messaging_Session__c",
+        "type": "reference",
+        "referenceTo": [
+          "MessagingSession"
+        ],
+        "relationshipName": "Messaging_Session__r"
+      },
+      {
+        "name": "Search_Question__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Search_Response_Id__c",
+        "type": "string"
+      },
+      {
+        "name": "Session_Id__c",
+        "type": "string"
+      },
+      {
+        "name": "User_Id__c",
+        "type": "string"
+      },
+      {
+        "name": "User_Rating__c",
+        "type": "double"
+      },
+      {
+        "name": "User_name__c",
+        "type": "string"
+      }
+    ],
+    "relationships": [
+      "OwnerId -> Group,User (via Owner)",
+      "Messaging_Session__c -> MessagingSession (via Messaging_Session__r)"
+    ],
+    "label": "User Feedback",
+    "queryable": true
+  },
+  "QA_Assessment__c": {
+    "fields": [
+      {
+        "name": "OwnerId",
+        "type": "reference",
+        "referenceTo": [
+          "Group",
+          "User"
+        ],
+        "relationshipName": "Owner"
+      },
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "Agent_1_Comment__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Agent_2_Comment__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Agent_3_Comment__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Approval_Status__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Average_Response_Time__c",
+        "type": "double"
+      },
+      {
+        "name": "Case_Owner_1__c",
+        "type": "reference",
+        "referenceTo": [
+          "User"
+        ],
+        "relationshipName": "Case_Owner_1__r"
+      },
+      {
+        "name": "Case_Owner_2__c",
+        "type": "reference",
+        "referenceTo": [
+          "User"
+        ],
+        "relationshipName": "Case_Owner_2__r"
+      },
+      {
+        "name": "Case_Owner_3__c",
+        "type": "reference",
+        "referenceTo": [
+          "User"
+        ],
+        "relationshipName": "Case_Owner_3__r"
+      },
+      {
+        "name": "Case_Owner_4__c",
+        "type": "reference",
+        "referenceTo": [
+          "User"
+        ],
+        "relationshipName": "Case_Owner_4__r"
+      },
+      {
+        "name": "Case_Owner_5__c",
+        "type": "reference",
+        "referenceTo": [
+          "User"
+        ],
+        "relationshipName": "Case_Owner_5__r"
+      },
+      {
+        "name": "Pain_Point__c",
+        "type": "picklist"
+      },
+      {
+        "name": "First_Response_Time_Score__c",
+        "type": "double"
+      },
+      {
+        "name": "QA_Name__c",
+        "type": "string"
+      },
+      {
+        "name": "Remark__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Status__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Final_Score__c",
+        "type": "double"
+      },
+      {
+        "name": "Finding_Point__c",
+        "type": "picklist"
+      },
+      {
+        "name": "First_Agent_Response_Time__c",
+        "type": "string"
+      },
+      {
+        "name": "Qualitative_Score__c",
+        "type": "double"
+      },
+      {
+        "name": "Quantitative_Score__c",
+        "type": "double"
+      },
+      {
+        "name": "Time_Resolution__c",
+        "type": "string"
+      },
+      {
+        "name": "Ticket_No__c",
+        "type": "reference",
+        "referenceTo": [
+          "Case"
+        ],
+        "relationshipName": "Ticket_No__r"
+      },
+      {
+        "name": "Owner_Profile_1__c",
+        "type": "string"
+      },
+      {
+        "name": "User_Profile_2__c",
+        "type": "string"
+      },
+      {
+        "name": "User_Profile_3__c",
+        "type": "string"
+      }
+    ],
+    "relationships": [
+      "OwnerId -> Group,User (via Owner)",
+      "Case_Owner_1__c -> User (via Case_Owner_1__r)",
+      "Case_Owner_2__c -> User (via Case_Owner_2__r)",
+      "Case_Owner_3__c -> User (via Case_Owner_3__r)",
+      "Case_Owner_4__c -> User (via Case_Owner_4__r)",
+      "Case_Owner_5__c -> User (via Case_Owner_5__r)",
+      "Ticket_No__c -> Case (via Ticket_No__r)"
+    ],
+    "label": "QA Assessment",
+    "queryable": true
+  },
+  "JIRA_Comments__c": {
+    "fields": [
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "Case__c",
+        "type": "reference",
+        "referenceTo": [
+          "Case"
+        ],
+        "relationshipName": "Case__r"
+      },
+      {
+        "name": "Comment_Date_Time__c",
+        "type": "datetime"
+      },
+      {
+        "name": "Comment__c",
+        "type": "textarea"
+      },
+      {
+        "name": "User__c",
+        "type": "string"
+      }
+    ],
+    "relationships": [
+      "Case__c -> Case (via Case__r)"
+    ],
+    "label": "JIRA Comments",
+    "queryable": true
+  },
+  "Live_Chat_Message__c": {
+    "fields": [
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "Ticket_Number__c",
+        "type": "reference",
+        "referenceTo": [
+          "Case"
+        ],
+        "relationshipName": "Ticket_Number__r"
+      },
+      {
+        "name": "Attachment_Type__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Attachment_URL__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Chat_Transcript_del__c",
+        "type": "reference",
+        "referenceTo": [
+          "LiveChatTranscript"
+        ],
+        "relationshipName": "Chat_Transcript_del__r"
+      },
+      {
+        "name": "Created_At__c",
+        "type": "datetime"
+      },
+      {
+        "name": "Live_Chat_Message__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Source__c",
+        "type": "picklist"
+      }
+    ],
+    "relationships": [
+      "Ticket_Number__c -> Case (via Ticket_Number__r)",
+      "Chat_Transcript_del__c -> LiveChatTranscript (via Chat_Transcript_del__r)"
+    ],
+    "label": "Live Chat Message",
+    "queryable": true
+  },
+  "EmailMessage": {
+    "fields": [
+      {
+        "name": "ParentId",
+        "type": "reference",
+        "referenceTo": [
+          "Case"
+        ],
+        "relationshipName": "Parent"
+      },
+      {
+        "name": "ActivityId",
+        "type": "reference",
+        "referenceTo": [
+          "Task"
+        ],
+        "relationshipName": null
+      },
+      {
+        "name": "TextBody",
+        "type": "textarea"
+      },
+      {
+        "name": "HtmlBody",
+        "type": "textarea"
+      },
+      {
+        "name": "Headers",
+        "type": "textarea"
+      },
+      {
+        "name": "Subject",
+        "type": "string"
+      },
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "FromName",
+        "type": "string"
+      },
+      {
+        "name": "FromAddress",
+        "type": "email"
+      },
+      {
+        "name": "ValidatedFromAddress",
+        "type": "picklist"
+      },
+      {
+        "name": "ToAddress",
+        "type": "string"
+      },
+      {
+        "name": "CcAddress",
+        "type": "string"
+      },
+      {
+        "name": "BccAddress",
+        "type": "string"
+      },
+      {
+        "name": "Incoming",
+        "type": "boolean"
+      },
+      {
+        "name": "HasAttachment",
+        "type": "boolean"
+      },
+      {
+        "name": "Status",
+        "type": "picklist"
+      },
+      {
+        "name": "MessageDate",
+        "type": "datetime"
+      },
+      {
+        "name": "ReplyToEmailMessageId",
+        "type": "reference",
+        "referenceTo": [
+          "EmailMessage"
+        ],
+        "relationshipName": "ReplyToEmailMessage"
+      },
+      {
+        "name": "IsPrivateDraft",
+        "type": "boolean"
+      },
+      {
+        "name": "IsExternallyVisible",
+        "type": "boolean"
+      },
+      {
+        "name": "MessageIdentifier",
+        "type": "string"
+      },
+      {
+        "name": "ThreadIdentifier",
+        "type": "string"
+      },
+      {
+        "name": "ClientThreadIdentifier",
+        "type": "string"
+      },
+      {
+        "name": "FromId",
+        "type": "reference",
+        "referenceTo": [
+          "Contact",
+          "Lead",
+          "User"
+        ],
+        "relationshipName": null
+      },
+      {
+        "name": "IsClientManaged",
+        "type": "boolean"
+      },
+      {
+        "name": "AttachmentIds",
+        "type": "string"
+      },
+      {
+        "name": "RelatedToId",
+        "type": "reference",
+        "referenceTo": [
+          "Account",
+          "ApprovalSubmission",
+          "ApprovalSubmissionDetail",
+          "ApprovalWorkItem",
+          "Article_FAQ_Activity__c",
+          "Article_Sub_Data_Category__c",
+          "Asset",
+          "AssetRelationship",
+          "CalculationMatrix",
+          "CalculationMatrixVersion",
+          "CalculationProcedure",
+          "CalculationProcedureVersion",
+          "Campaign",
+          "Case",
+          "ChangeRequest",
+          "CommSubscriptionConsent",
+          "ContactRequest",
+          "Contract",
+          "ContractLineItem",
+          "Data_Category__c",
+          "DelegatedAccount",
+          "EngagementAttendee",
+          "EngagementInteraction",
+          "EngagementTopic",
+          "Entitlement",
+          "ExpressionSet",
+          "ExpressionSetVersion",
+          "FAQ_Activity_Line_Item__c",
+          "Image",
+          "Incident",
+          "ListEmail",
+          "LiveAgentSession",
+          "LiveChatTranscript",
+          "Live_Chat_Message__c",
+          "Location",
+          "Opportunity",
+          "Order",
+          "PartyConsent",
+          "Problem",
+          "ProcessException",
+          "Product2",
+          "QA_Assessment__c",
+          "Quote",
+          "RecordAlert",
+          "RecordAlertActionableTarget",
+          "ServiceContract",
+          "ServiceResource",
+          "Solution",
+          "Sub_Data_Category__c",
+          "SurveyQuestion",
+          "User_Feedback__c",
+          "WorkOrder",
+          "WorkOrderLineItem",
+          "WorkPlan",
+          "WorkPlanTemplate",
+          "WorkPlanTemplateEntry",
+          "WorkStep",
+          "WorkStepTemplate",
+          "getstream__c"
+        ],
+        "relationshipName": "RelatedTo"
+      },
+      {
+        "name": "IsTracked",
+        "type": "boolean"
+      },
+      {
+        "name": "IsOpened",
+        "type": "boolean"
+      },
+      {
+        "name": "FirstOpenedDate",
+        "type": "datetime"
+      },
+      {
+        "name": "LastOpenedDate",
+        "type": "datetime"
+      },
+      {
+        "name": "IsBounced",
+        "type": "boolean"
+      },
+      {
+        "name": "EmailTemplateId",
+        "type": "reference",
+        "referenceTo": [
+          "EmailTemplate"
+        ],
+        "relationshipName": "EmailTemplate"
+      },
+      {
+        "name": "EmailRoutingAddressId",
+        "type": "reference",
+        "referenceTo": [
+          "EmailRoutingAddress"
+        ],
+        "relationshipName": "EmailRoutingAddress"
+      },
+      {
+        "name": "AutomationType",
+        "type": "picklist"
+      },
+      {
+        "name": "Source",
+        "type": "picklist"
+      },
+      {
+        "name": "Case_Status__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Custom_Status__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Owner_Profile__c",
+        "type": "string"
+      },
+      {
+        "name": "Sent_From_Flow__c",
+        "type": "boolean"
+      }
+    ],
+    "relationships": [
+      "ParentId -> Case (via Parent)",
+      "ActivityId -> Task (via None)",
+      "ReplyToEmailMessageId -> EmailMessage (via ReplyToEmailMessage)",
+      "FromId -> Contact,Lead,User (via None)",
+      "RelatedToId -> Account,ApprovalSubmission,ApprovalSubmissionDetail,ApprovalWorkItem,Article_FAQ_Activity__c,Article_Sub_Data_Category__c,Asset,AssetRelationship,CalculationMatrix,CalculationMatrixVersion,CalculationProcedure,CalculationProcedureVersion,Campaign,Case,ChangeRequest,CommSubscriptionConsent,ContactRequest,Contract,ContractLineItem,Data_Category__c,DelegatedAccount,EngagementAttendee,EngagementInteraction,EngagementTopic,Entitlement,ExpressionSet,ExpressionSetVersion,FAQ_Activity_Line_Item__c,Image,Incident,ListEmail,LiveAgentSession,LiveChatTranscript,Live_Chat_Message__c,Location,Opportunity,Order,PartyConsent,Problem,ProcessException,Product2,QA_Assessment__c,Quote,RecordAlert,RecordAlertActionableTarget,ServiceContract,ServiceResource,Solution,Sub_Data_Category__c,SurveyQuestion,User_Feedback__c,WorkOrder,WorkOrderLineItem,WorkPlan,WorkPlanTemplate,WorkPlanTemplateEntry,WorkStep,WorkStepTemplate,getstream__c (via RelatedTo)",
+      "EmailTemplateId -> EmailTemplate (via EmailTemplate)",
+      "EmailRoutingAddressId -> EmailRoutingAddress (via EmailRoutingAddress)"
+    ],
+    "label": "Email Message",
+    "queryable": true
+  },
+  "Agent_Response_Time__c": {
+    "fields": [
+      {
+        "name": "OwnerId",
+        "type": "reference",
+        "referenceTo": [
+          "Group",
+          "User"
+        ],
+        "relationshipName": "Owner"
+      },
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "Case__c",
+        "type": "reference",
+        "referenceTo": [
+          "Case"
+        ],
+        "relationshipName": "Case__r"
+      },
+      {
+        "name": "Agent_Reply_Time__c",
+        "type": "datetime"
+      },
+      {
+        "name": "Reference_Time__c",
+        "type": "datetime"
+      },
+      {
+        "name": "Reference_Type__c",
+        "type": "picklist"
+      },
+      {
+        "name": "Response_Time_minutes__c",
+        "type": "double"
+      },
+      {
+        "name": "Agent__c",
+        "type": "reference",
+        "referenceTo": [
+          "User"
+        ],
+        "relationshipName": "Agent__r"
+      },
+      {
+        "name": "Last_Customer_Reply_Time__c",
+        "type": "datetime"
+      },
+      {
+        "name": "Queue_Wait_Time__c",
+        "type": "double"
+      }
+    ],
+    "relationships": [
+      "OwnerId -> Group,User (via Owner)",
+      "Case__c -> Case (via Case__r)",
+      "Agent__c -> User (via Agent__r)"
+    ],
+    "label": "Agent Response Time",
+    "queryable": true
+  },
+  "Case_Owner_History__c": {
+    "fields": [
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "Case__c",
+        "type": "reference",
+        "referenceTo": [
+          "Case"
+        ],
+        "relationshipName": "Case__r"
+      },
+      {
+        "name": "Case_Number__c",
+        "type": "string"
+      },
+      {
+        "name": "Case_Owner__c",
+        "type": "string"
+      },
+      {
+        "name": "End_Time__c",
+        "type": "datetime"
+      },
+      {
+        "name": "IsChild__c",
+        "type": "boolean"
+      },
+      {
+        "name": "Owner_Type__c",
+        "type": "string"
+      },
+      {
+        "name": "Start_Time__c",
+        "type": "datetime"
+      },
+      {
+        "name": "Status__c",
+        "type": "string"
+      },
+      {
+        "name": "User__c",
+        "type": "reference",
+        "referenceTo": [
+          "User"
+        ],
+        "relationshipName": "User__r"
+      },
+      {
+        "name": "Duration__c",
+        "type": "double"
+      },
+      {
+        "name": "End_Time_Formula__c",
+        "type": "string"
+      },
+      {
+        "name": "IsParent_Formula__c",
+        "type": "boolean"
+      },
+      {
+        "name": "Start_Time_Formula__c",
+        "type": "string"
+      },
+      {
+        "name": "Duration_Minutes__c",
+        "type": "double"
+      },
+      {
+        "name": "Agent_Profile__c",
+        "type": "string"
+      },
+      {
+        "name": "Case_Origin__c",
+        "type": "string"
+      },
+      {
+        "name": "NBC_Case_Created_Date_Auto__c",
+        "type": "datetime"
+      },
+      {
+        "name": "Last_Modified_Duration_Min__c",
+        "type": "double"
+      },
+      {
+        "name": "Created_Date__c",
+        "type": "datetime"
+      },
+      {
+        "name": "Last_Modified_Date__c",
+        "type": "datetime"
+      }
+    ],
+    "relationships": [
+      "Case__c -> Case (via Case__r)",
+      "User__c -> User (via User__r)"
+    ],
+    "label": "Case Owner History",
+    "queryable": true
+  },
+  "Conversation": {
+    "fields": [
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "ConversationIdentifier",
+        "type": "string"
+      },
+      {
+        "name": "StartTime",
+        "type": "datetime"
+      },
+      {
+        "name": "StartTimeMilliSecs",
+        "type": "int"
+      },
+      {
+        "name": "EndTime",
+        "type": "datetime"
+      },
+      {
+        "name": "EndTimeMilliSecs",
+        "type": "int"
+      },
+      {
+        "name": "ConversationChannelId",
+        "type": "reference",
+        "referenceTo": [
+          "CallCenter",
+          "MessagingChannel"
+        ],
+        "relationshipName": null
+      }
+    ],
+    "relationships": [
+      "ConversationChannelId -> CallCenter,MessagingChannel (via None)"
+    ],
+    "label": "Conversation",
+    "queryable": true
+  },
+  "LiveAgentSession": {
+    "fields": [
+      {
+        "name": "OwnerId",
+        "type": "reference",
+        "referenceTo": [
+          "Group",
+          "User"
+        ],
+        "relationshipName": "Owner"
+      },
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "AgentId",
+        "type": "reference",
+        "referenceTo": [
+          "User"
+        ],
+        "relationshipName": "Agent"
+      },
+      {
+        "name": "LoginTime",
+        "type": "datetime"
+      },
+      {
+        "name": "LogoutTime",
+        "type": "datetime"
+      },
+      {
+        "name": "TimeInOnlineStatus",
+        "type": "int"
+      },
+      {
+        "name": "TimeInAwayStatus",
+        "type": "int"
+      },
+      {
+        "name": "TimeInChats",
+        "type": "int"
+      },
+      {
+        "name": "TimeIdle",
+        "type": "int"
+      },
+      {
+        "name": "TimeAtCapacity",
+        "type": "int"
+      },
+      {
+        "name": "ChatReqAssigned",
+        "type": "int"
+      },
+      {
+        "name": "ChatReqEngaged",
+        "type": "int"
+      },
+      {
+        "name": "ChatReqDeclined",
+        "type": "int"
+      },
+      {
+        "name": "ChatReqTimedOut",
+        "type": "int"
+      },
+      {
+        "name": "NumFlagRaised",
+        "type": "int"
+      },
+      {
+        "name": "NumFlagLoweredAgent",
+        "type": "int"
+      },
+      {
+        "name": "NumFlagLoweredSupervisor",
+        "type": "int"
+      }
+    ],
+    "relationships": [
+      "OwnerId -> Group,User (via Owner)",
+      "AgentId -> User (via Agent)"
+    ],
+    "label": "Chat Session",
+    "queryable": true
+  },
+  "LinkedArticle": {
+    "fields": [
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "KnowledgeArticleVersionId",
+        "type": "reference",
+        "referenceTo": [
+          "Knowledge__kav"
+        ],
+        "relationshipName": "KnowledgeArticleVersion"
+      },
+      {
+        "name": "LinkedEntityId",
+        "type": "reference",
+        "referenceTo": [
+          "ChangeRequest",
+          "Incident",
+          "LiveChatTranscript",
+          "MessagingSession",
+          "Problem",
+          "Product2",
+          "SocialPost",
+          "SurveyInvitation",
+          "VoiceCall",
+          "WorkOrder",
+          "WorkOrderLineItem"
+        ],
+        "relationshipName": "LinkedEntity"
+      },
+      {
+        "name": "KnowledgeArticleId",
+        "type": "reference",
+        "referenceTo": [
+          "Knowledge__ka"
+        ],
+        "relationshipName": "KnowledgeArticle"
+      },
+      {
+        "name": "Type",
+        "type": "string"
+      }
+    ],
+    "relationships": [
+      "KnowledgeArticleVersionId -> Knowledge__kav (via KnowledgeArticleVersion)",
+      "LinkedEntityId -> ChangeRequest,Incident,LiveChatTranscript,MessagingSession,Problem,Product2,SocialPost,SurveyInvitation,VoiceCall,WorkOrder,WorkOrderLineItem (via LinkedEntity)",
+      "KnowledgeArticleId -> Knowledge__ka (via KnowledgeArticle)"
+    ],
+    "label": "Linked Article",
+    "queryable": true
+  },
+  "Article_FAQ_Activity__c": {
+    "fields": [
+      {
+        "name": "OwnerId",
+        "type": "reference",
+        "referenceTo": [
+          "Group",
+          "User"
+        ],
+        "relationshipName": "Owner"
+      },
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "Article_Dislikes__c",
+        "type": "double"
+      },
+      {
+        "name": "Article_Likes__c",
+        "type": "double"
+      },
+      {
+        "name": "Article_Views__c",
+        "type": "double"
+      },
+      {
+        "name": "Knowledge_Article__c",
+        "type": "reference",
+        "referenceTo": [
+          "Knowledge__kav"
+        ],
+        "relationshipName": "Knowledge_Article__r"
+      },
+      {
+        "name": "Dislike_Percentage__c",
+        "type": "percent"
+      },
+      {
+        "name": "Like_Percentage__c",
+        "type": "percent"
+      }
+    ],
+    "relationships": [
+      "OwnerId -> Group,User (via Owner)",
+      "Knowledge_Article__c -> Knowledge__kav (via Knowledge_Article__r)"
+    ],
+    "label": "Article FAQ Activity",
+    "queryable": true
+  },
+  "PlayStore_Review__c": {
+    "fields": [
+      {
+        "name": "OwnerId",
+        "type": "reference",
+        "referenceTo": [
+          "Group",
+          "User"
+        ],
+        "relationshipName": "Owner"
+      },
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "Author_Name__c",
+        "type": "string"
+      },
+      {
+        "name": "Case__c",
+        "type": "reference",
+        "referenceTo": [
+          "Case"
+        ],
+        "relationshipName": "Case__r"
+      },
+      {
+        "name": "Comment__c",
+        "type": "textarea"
+      },
+      {
+        "name": "Rating__c",
+        "type": "double"
+      },
+      {
+        "name": "Review_ID__c",
+        "type": "string"
+      },
+      {
+        "name": "json__c",
+        "type": "textarea"
+      }
+    ],
+    "relationships": [
+      "OwnerId -> Group,User (via Owner)",
+      "Case__c -> Case (via Case__r)"
+    ],
+    "label": "PlayStore Review",
+    "queryable": true
+  },
+  "User_Queries__c": {
+    "fields": [
+      {
+        "name": "OwnerId",
+        "type": "reference",
+        "referenceTo": [
+          "Group",
+          "User"
+        ],
+        "relationshipName": "Owner"
+      },
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "Query_Origin__c",
+        "type": "picklist"
+      },
+      {
+        "name": "User_Question__c",
+        "type": "textarea"
+      }
+    ],
+    "relationships": [
+      "OwnerId -> Group,User (via Owner)"
+    ],
+    "label": "User Queries",
+    "queryable": true
+  },
+  "SurveyTaker__c": {
+    "fields": [
+      {
+        "name": "OwnerId",
+        "type": "reference",
+        "referenceTo": [
+          "Group",
+          "User"
+        ],
+        "relationshipName": "Owner"
+      },
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "Case__c",
+        "type": "reference",
+        "referenceTo": [
+          "Case"
+        ],
+        "relationshipName": "Case__r"
+      },
+      {
+        "name": "Completed__c",
+        "type": "boolean"
+      },
+      {
+        "name": "Contact__c",
+        "type": "reference",
+        "referenceTo": [
+          "Contact"
+        ],
+        "relationshipName": "Contact__r"
+      },
+      {
+        "name": "Survey__c",
+        "type": "reference",
+        "referenceTo": [
+          "Survey__c"
+        ],
+        "relationshipName": "Survey__r"
+      },
+      {
+        "name": "Taken__c",
+        "type": "string"
+      },
+      {
+        "name": "User__c",
+        "type": "reference",
+        "referenceTo": [
+          "User"
+        ],
+        "relationshipName": "User__r"
+      },
+      {
+        "name": "ClosedDate__c",
+        "type": "datetime"
+      }
+    ],
+    "relationships": [
+      "OwnerId -> Group,User (via Owner)",
+      "Case__c -> Case (via Case__r)",
+      "Contact__c -> Contact (via Contact__r)",
+      "Survey__c -> Survey__c (via Survey__r)",
+      "User__c -> User (via User__r)"
+    ],
+    "label": "Survey Taker",
+    "queryable": true
+  },
+  "SurveyQuestionResponse__c": {
+    "fields": [
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "Survey_Question__c",
+        "type": "reference",
+        "referenceTo": [
+          "Survey_Question__c"
+        ],
+        "relationshipName": "Survey_Question__r"
+      },
+      {
+        "name": "SurveyTaker__c",
+        "type": "reference",
+        "referenceTo": [
+          "SurveyTaker__c"
+        ],
+        "relationshipName": "SurveyTaker__r"
+      },
+      {
+        "name": "Response__c",
+        "type": "textarea"
+      },
+      {
+        "name": "of_Time_Question_was_Responded_to__c",
+        "type": "double"
+      },
+      {
+        "name": "Question_Type__c",
+        "type": "string"
+      },
+      {
+        "name": "Survey__c",
+        "type": "string"
+      },
+      {
+        "name": "Survey_Response__c",
+        "type": "double"
+      }
+    ],
+    "relationships": [
+      "Survey_Question__c -> Survey_Question__c (via Survey_Question__r)",
+      "SurveyTaker__c -> SurveyTaker__c (via SurveyTaker__r)"
+    ],
+    "label": "Survey Question Response",
+    "queryable": true
+  },
+  "GuestArticleVote__c": {
+    "fields": [
+      {
+        "name": "OwnerId",
+        "type": "reference",
+        "referenceTo": [
+          "Group",
+          "User"
+        ],
+        "relationshipName": "Owner"
+      },
+      {
+        "name": "Name",
+        "type": "string"
+      },
+      {
+        "name": "GuestUserId__c",
+        "type": "string"
+      },
+      {
+        "name": "IsUpvoted__c",
+        "type": "boolean"
+      },
+      {
+        "name": "Knowledge__c",
+        "type": "reference",
+        "referenceTo": [
+          "Knowledge__kav"
+        ],
+        "relationshipName": "Knowledge__r"
+      }
+    ],
+    "relationships": [
+      "OwnerId -> Group,User (via Owner)",
+      "Knowledge__c -> Knowledge__kav (via Knowledge__r)"
+    ],
+    "label": "Guest Article Vote",
+    "queryable": true
+  }
+}

@@ -1,0 +1,308 @@
+[
+  {
+    "object": "Case",
+    "count": 439208,
+    "min_date": "2022-08-04",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "CaseComment",
+    "count": 48121,
+    "min_date": "2022-08-04",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "CaseArticle",
+    "count": 0,
+    "min_date": "N/A",
+    "max_date": "N/A"
+  },
+  {
+    "object": "CaseMilestone",
+    "count": 387937,
+    "min_date": "2022-08-04",
+    "max_date": "2025-11-12"
+  },
+  {
+    "object": "CaseTeamMember",
+    "count": 0,
+    "min_date": "N/A",
+    "max_date": "N/A"
+  },
+  {
+    "object": "CaseContactRole",
+    "count": 0,
+    "min_date": "N/A",
+    "max_date": "N/A"
+  },
+  {
+    "object": "Case_Owner_History__c",
+    "count": 3023513,
+    "min_date": "2022-08-04",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "Agent_Response_Time__c",
+    "count": 332649,
+    "min_date": "2025-07-01",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "MessagingSession",
+    "count": 39889,
+    "min_date": "2025-10-15",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "MessagingEndUser",
+    "count": 38694,
+    "min_date": "2025-09-30",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "LiveChatTranscript",
+    "count": 31281,
+    "min_date": "2022-09-01",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "LiveChatTranscriptEvent",
+    "count": 165784,
+    "min_date": "2022-09-01",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "LiveChatVisitor",
+    "count": 31333,
+    "min_date": "2022-08-10",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "LiveAgentSession",
+    "count": 5211,
+    "min_date": "2022-08-10",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "Live_Chat_Message__c",
+    "count": 1623330,
+    "min_date": "2022-11-14",
+    "max_date": "2025-12-31"
+  },
+  {
+    "object": "VoiceCall",
+    "count": 0,
+    "min_date": "N/A",
+    "max_date": "N/A"
+  },
+  {
+    "object": "Conversation",
+    "count": 38694,
+    "min_date": "2025-09-30",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "ConversationEntry",
+    "count": 1043003,
+    "min_date": "2025-09-30",
+    "max_date": "2026-02-16"
+  },
+  {
+    "object": "ConversationParticipant",
+    "count": 168980,
+    "min_date": "2025-09-30",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "KnowledgeArticle",
+    "count": 1821,
+    "min_date": "2022-02-25",
+    "max_date": "2026-02-19"
+  },
+  {
+    "object": "Knowledge__kav",
+    "count": 1840,
+    "min_date": "2022-02-25",
+    "max_date": "2026-02-19"
+  },
+  {
+    "object": "KnowledgeArticleViewStat",
+    "count": 8385,
+    "min_date": "N/A",
+    "max_date": "N/A"
+  },
+  {
+    "object": "LinkedArticle",
+    "count": 0,
+    "min_date": "N/A",
+    "max_date": "N/A"
+  },
+  {
+    "object": "Data_Category__c",
+    "count": 18,
+    "min_date": "2025-09-29",
+    "max_date": "2026-01-23"
+  },
+  {
+    "object": "Article_FAQ_Activity__c",
+    "count": 1951,
+    "min_date": "2025-10-15",
+    "max_date": "2026-02-19"
+  },
+  {
+    "object": "FAQ_Activity_Line_Item__c",
+    "count": 46816,
+    "min_date": "2025-10-29",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "Article_Sub_Data_Category__c",
+    "count": 1526,
+    "min_date": "2025-10-15",
+    "max_date": "2026-02-19"
+  },
+  {
+    "object": "Sub_Data_Category__c",
+    "count": 121,
+    "min_date": "2025-09-29",
+    "max_date": "2026-01-23"
+  },
+  {
+    "object": "Survey",
+    "count": 2,
+    "min_date": "2022-07-18",
+    "max_date": "2022-07-18"
+  },
+  {
+    "object": "SurveyInvitation",
+    "count": 0,
+    "min_date": "N/A",
+    "max_date": "N/A"
+  },
+  {
+    "object": "SurveyResponse",
+    "count": 0,
+    "min_date": "N/A",
+    "max_date": "N/A"
+  },
+  {
+    "object": "SurveyQuestionResponse",
+    "count": 0,
+    "min_date": "N/A",
+    "max_date": "N/A"
+  },
+  {
+    "object": "Survey__c",
+    "count": 1,
+    "min_date": "2022-07-18",
+    "max_date": "2022-07-18"
+  },
+  {
+    "object": "Survey_Question__c",
+    "count": 2,
+    "min_date": "2022-07-18",
+    "max_date": "2022-07-18"
+  },
+  {
+    "object": "SurveyQuestionResponse__c",
+    "count": 21515,
+    "min_date": "2022-08-04",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "SurveyTaker__c",
+    "count": 13967,
+    "min_date": "2022-08-04",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "User_Feedback__c",
+    "count": 2207,
+    "min_date": "2025-11-03",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "QA_Assessment__c",
+    "count": 23685,
+    "min_date": "2022-08-16",
+    "max_date": "2024-11-14"
+  },
+  {
+    "object": "BotDefinition",
+    "count": 2,
+    "min_date": "2024-07-05",
+    "max_date": "2025-09-25"
+  },
+  {
+    "object": "BotVersion",
+    "count": 2,
+    "min_date": "2024-07-05",
+    "max_date": "2025-09-25"
+  },
+  {
+    "object": "Network",
+    "count": 6,
+    "min_date": "2022-07-19",
+    "max_date": "2026-02-06"
+  },
+  {
+    "object": "NetworkMember",
+    "count": 120,
+    "min_date": "2022-07-19",
+    "max_date": "2026-02-06"
+  },
+  {
+    "object": "EmailMessage",
+    "count": 1026968,
+    "min_date": "2022-08-04",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "JIRA_Comments__c",
+    "count": 0,
+    "min_date": "N/A",
+    "max_date": "N/A"
+  },
+  {
+    "object": "PlayStore_Review__c",
+    "count": 17385,
+    "min_date": "2022-11-11",
+    "max_date": "2026-01-15"
+  },
+  {
+    "object": "User_Queries__c",
+    "count": 68912,
+    "min_date": "2025-10-15",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "Error_Log__c",
+    "count": 21,
+    "min_date": "2025-11-27",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "GuestArticleVote__c",
+    "count": 21913,
+    "min_date": "2022-07-30",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "Contact",
+    "count": 177366,
+    "min_date": "2022-08-04",
+    "max_date": "2026-02-24"
+  },
+  {
+    "object": "Account",
+    "count": 12,
+    "min_date": "2022-02-25",
+    "max_date": "2022-07-20"
+  },
+  {
+    "object": "User",
+    "count": 118,
+    "min_date": "2022-02-25",
+    "max_date": "2026-02-06"
+  }
+]
